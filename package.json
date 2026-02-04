@@ -1,0 +1,12 @@
+{
+  "name": "sab-autojoiner-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node main-api.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "express": "^4.19.2"
+  }
+}
